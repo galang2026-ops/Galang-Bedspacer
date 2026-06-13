@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galang Bedspace</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section{
+    background:white;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.section h2{
+    color:#ff1493;
+    margin-bottom:15px;
+}
+
+.contact-info p{
+    margin-bottom:10px;
+}
+
+.amenities{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:10px;
+}
+
+.amenities div{
+    background:#ffe4f1;
+    padding:12px;
+    border-radius:8px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cta{
+    text-align:center;
+    background:#ff1493;
+    color:white;
+    padding:50px 20px;
+    border-radius:15px;
+}
+
+.cta h2{
+    color:white;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:white;
+    color:#ff1493;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#f2f2f2;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Galang Bedspace</h1>
+    <p>Safe, Comfortable, and Affordable Living for Ladies</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>About the Property</h2>
+        <p>
+            Our Girls-Only Apartment provides a safe, clean, and comfortable
+            living environment for students and working professionals.
+            We offer affordable bedspace accommodations with essential amenities
+            and a secure atmosphere.
+        </p>
+    </div>
+
+    <div class="section contact-info">
+        <h2>Contact Information</h2>
+
+        <p><strong>Address:</strong> OMNC Street beside Jollibee (1 minute walk to OMNC)</p>
+
+        <p><strong>Phone:</strong>
+            <a href="tel:+639633068739">+63 963 306 8739</a>
+        </p>
+
+        <p><strong>Location:</strong>
+            <a href="https://www.google.com/maps/place/Galang+Boarding+House%2FBed+Spacer/"
+               target="_blank">
+               View on Google Maps
+            </a>
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Amenities</h2>
+
+        <div class="amenities">
+            <div>✅ Air-conditioned Rooms</div>
+            <div>✅ Electric Fan</div>
+            <div>✅ CCTV Security</div>
+            <div>✅ Kitchen Access</div>
+            <div>✅ Laundry Area</div>
+            <div>✅ Refrigerator</div>
+            <div>✅ Study Area</div>
+            <div>✅ Water Included</div>
+            <div>✅ Electricity Included</div>
+            <div>✅ Cabinet / Closet</div>
+            <div>✅ Parking Area</div>
+            <div>✅ 24/7 Security</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Target Tenants</h2>
+
+        <ul>
+            <li>Students</li>
+            <li>Working Professionals</li>
+            <li>Reviewees</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>House Rules</h2>
+
+        <ol>
+            <li>Maintain cleanliness at all times.</li>
+            <li>Respect fellow tenants and observe quiet hours.</li>
+            <li>No illegal activities inside the premises.</li>
+            <li>Visitors must be approved by management.</li>
+            <li>Follow all safety and security guidelines.</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>Nearby Establishments</h2>
+
+        <ul>
+            <li>Jollibee</li>
+            <li>OMNC Campus</li>
+            <li>Convenience Stores</li>
+            <li>Public Transportation Terminal</li>
+            <li>Pharmacy and Grocery Stores</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Gallery</h2>
+
+        <div class="gallery">
+            <img src="building.jpg" alt="Building Exterior">
+            <img src="bedroom.jpg" alt="Bedroom">
+            <img src="comfort-room.jpg" alt="Comfort Room">
+            <img src="kitchen.jpg" alt="Kitchen Area">
+            <img src="common-area.jpg" alt="Common Area">
+        </div>
+    </div>
+
+    <div class="cta">
+        <h2>Reserve Your Bedspace Today!</h2>
+
+        <p>
+            Safe, secure, and affordable accommodation for ladies.
+        </p>
+
+        <a href="tel:+639633068739" class="btn">
+            Call Now
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Galang Bedspace. All Rights Reserved.
+</footer>
+
+</body>
+</html>
